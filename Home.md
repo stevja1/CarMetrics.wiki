@@ -4,9 +4,13 @@ The API consists of three parts:
 * VehicleAPI - Used to manage user vehicles
 * MileageAPI - Used to associate mileage records to a user's vehicle
 
-## Endpoint
+## Endpoint Information
+Not sure how individual requests are authenticated... :/
 
 ## UserAPI
+
+***
+
 The following describes the methods and data structures used to communicate with the UserAPI endpoint.
 
 ### Methods
@@ -75,6 +79,9 @@ On failure, null is returned.
 * email
 
 ## VehicleAPI
+
+***
+
 The following describes the methods and data structures used to communicate with the VehicleAPI endpoint.
 
 ### Methods
@@ -91,6 +98,9 @@ VehicleAPI.remove
 ### Data Structures
 
 ## MilageAPI
+
+***
+
 The following describes the methods and data structures used to communicate with the MileageAPI endpoint.
 
 ### Methods
