@@ -32,7 +32,7 @@ user.username
 On success, a User object is returned.
 On failure, ??? is returned.
 
-UserAPI.save
+#### UserAPI.save
 ##### Description
 Inserts/Updates a user record. The `status` parameter is optional. If omitted, the default value will be 'DISABLED'.
 
@@ -49,12 +49,19 @@ user.status
 On success, a User object is returned with the new state of the user.
 On failure, ??? is returned.
 
-UserAPI.authenticate
+#### UserAPI.authenticate
 ##### Description
-##### Parameters
-##### Returns
+Authenticates a user.
 
-UserAPI.remove
+##### Parameters
+user.username
+user.password
+
+##### Returns
+On success, a "SUCCESS" message is returned.
+On failure, null is returned.
+
+#### UserAPI.remove
 ##### Description
 ##### Parameters
 ##### Returns
