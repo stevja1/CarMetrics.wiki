@@ -10,15 +10,33 @@ The API consists of three parts:
 The following describes the methods and data structures used to communicate with the UserAPI endpoint.
 
 ### Methods
-UserAPI.getUserById
-#### Parameters
+#### UserAPI.getUserById
+##### Description
+Retrieves a single user record associated with the provided user id.
 
-UserAPI.getUserByUsername
+##### Parameters
+user.userId
+
+##### Return
+On success, a User object is returned.
+On failure, ??? is returned.
+
+#### UserAPI.getUserByUsername
+##### Description
+##### Parameters
+##### Return
+
 UserAPI.save
 UserAPI.authenticate
 UserAPI.remove
 
 ### Data Structures
+#### User
+* id
+* userName
+* firstName
+* lastName
+* email
 
 ## VehicleAPI
 The following describes the methods and data structures used to communicate with the VehicleAPI endpoint.
