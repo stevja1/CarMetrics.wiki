@@ -7,6 +7,13 @@ The API consists of three parts:
 ## Endpoint Information
 Not sure how individual requests are authenticated... :/
 
+### Transactions
+The Mileage and Vehicle APIs use transactions to assist offline operation. Whenever changes are made to a Vehicle object, or if Mileage records are created/updated/deleted, transaction IDs are created and associated with the transaction. Each transaction record contains two things:
+* The ID of the object updated (Vehicle ID or Mileage ID)
+* A transaction type (INSERT, UPDATE, DELETE)
+
+There are separate transaction tables for Vehicle changes and Mileage changes.
+
 ## UserAPI
 
 ***
